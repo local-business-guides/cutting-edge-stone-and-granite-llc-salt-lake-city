@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://local-business-guides.github.io/cutting-edge-stone-and-granite-llc-salt-lake-city/sitemap.xml
