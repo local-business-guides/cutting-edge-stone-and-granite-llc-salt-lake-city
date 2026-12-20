@@ -32,6 +32,9 @@
 - [Granite Countertops in Salt Lake City](https://local-business-guides.github.io/cutting-edge-stone-and-granite-llc-salt-lake-city/granite-countertops-in-salt-lake-city/): Plan granite countertops in salt lake city with custom design and installation. Explore slab options in Salt Lake City, then call Cutting Edge today.
 - [Choosing the Best Granite Countertops](https://local-business-guides.github.io/cutting-edge-stone-and-granite-llc-salt-lake-city/best-granite-countertops/): Compare the best granite countertops for your Salt Lake City project, with custom design, fabrication and installation. Call Cutting Edge to plan your visit.
 
+## Newsroom
+- [Salt Lake City Countertop Shoppers Can Explore a New Granite Guide and Podcast](https://local-business-guides.github.io/cutting-edge-stone-and-granite-llc-salt-lake-city/news/2026-12-20-salt-lake-city-countertop-shoppers-can-explore-a/): Cutting Edge Stone and Granite LLC has published a local granite countertop guide, a podcast episode and an audio version on SoundCloud. (2026-12-20)
+
 ## Pages
 - [Granite Countertops in Salt Lake City, Utah](https://local-business-guides.github.io/cutting-edge-stone-and-granite-llc-salt-lake-city/): Explore a wide selection of natural stone and plan custom countertops for your Salt Lake City home or business. Call +1801-261-2008.
 - [About Cutting Edge Stone and Granite LLC](https://local-business-guides.github.io/cutting-edge-stone-and-granite-llc-salt-lake-city/about/): About Cutting Edge Stone and Granite LLC, Salt Lake City.
@@ -39,3 +42,4 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/cutting-edge-stone-and-granite-llc-salt-lake-city/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/cutting-edge-stone-and-granite-llc-salt-lake-city/news/rss.xml)
